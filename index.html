@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <title>Previsão do tempo</title>
+</head>
+<body>
+    <div class="app-container">
+        <div class="left-column">
+            <nav class="navbar-container">
+                <img src="./img/logo.svg" alt="logo Previsão do tempo">
+                <input class="custom-input" type="text" name="city" id="city" placeholder="Procure por cidades">
+            </nav>
+            <div class="showcase-container">
+                <div class="showcase-text">
+                    <h2>São Paulo</h2>
+                    <p>Chance de chuva: 0%</p>
+                    <h2>27°</h2>
+                </div>
+                <img src="./img/sun-clouds.svg" alt="Sol com poucas nuvens">
+            </div>
+            <div class="hourly-forecast-container">
+                <div class="hour-weather-item">
+                    <p>7:00 AM</p>
+                    <img src="./img/sun.svg" alt="Sol">
+                    <p>30°</p>
+                </div>
+                <div class="hour-weather-item">
+                    <p>10:00 AM</p>
+                    <img src="./img/sun-clouds.svg" alt="Sol com poucas nuvens">
+                    <p>29°</p>
+                </div>
+                <div class="hour-weather-item">
+                    <p>2:00 PM</p>
+                    <img src="./img/sun-cloud.svg" alt="Sol com nuvem">
+                    <p>25°</p>
+                </div>
+                <div class="hour-weather-item">
+                    <p>6:00 PM</p>
+                    <img src="./img/clouds.svg" alt="Nublado">
+                    <p>23°</p>
+                </div>
+                <div class="hour-weather-item">
+                    <p>9:00 PM</p>
+                    <img src="./img/moon-clouds.svg" alt="Noite com nuvens">
+                    <p>20°</p>
+                </div>
+            </div>
+            <div class="weather-details-container">
+                <div class="weather-detail-item">
+                    <p>Sensação Térmica</p>
+                    <div>
+                        <img src="./img/temperature.svg" alt="Sensação Térmica">
+                        <p>34°</p>
+                    </div>
+                </div>
+                <div class="weather-detail-item">
+                    <p>Chance de Chuva</p>
+                    <div>
+                        <img src="./img/rain.svg" alt="Chance de Chuva">
+                        <p>10%</p>
+                    </div>
+                </div>
+                <div class="weather-detail-item">
+                    <p>Vento</p>
+                    <div>
+                        <img src="./img/wind.svg" alt="Vento">
+                        <p>2 <span>km/h</span></p>
+                    </div>
+                </div>
+                <div class="weather-detail-item">
+                    <p>Índice UV</p>
+                    <div>
+                        <img src="./img/sun-2.svg" alt="Índice UV">
+                        <p>6</p>
+                    </div>
+                </div>
+            </div> 
+        </div>
+        <div class="right-column">
+            <nav class="navbar-container">
+            </nav>
+        </div>
+    </div>
+</body>
+</html>
